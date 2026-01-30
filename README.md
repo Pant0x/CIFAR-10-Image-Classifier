@@ -1,8 +1,3 @@
----
-title: CIFAR-10 Image Classifier
-emoji: 🖼️
----
-
 # 🚀 CIFAR-10 Image Classifier
 
 This is a **Streamlit** app running a **TensorFlow/Keras CNN** trained on the **CIFAR-10** dataset.  
